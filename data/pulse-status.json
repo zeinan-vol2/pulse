@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:57:24Z",
+  "generated_at": "2026-12-14T22:17:24Z",
   "target": "https://zeinan.fyi",
   "overall": "down",
   "tracking_started_at": null,
@@ -10,7 +10,7 @@
       "status": "good"
     },
     "dns": {
-      "ms": 35,
+      "ms": 27,
       "status": "good"
     }
   },
@@ -18,37 +18,37 @@
     "us-east-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 62,
+      "ttfb_ms": 60,
       "uptime_tracked_pct": 99.32
     },
     "us-east-2": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 59,
+      "ttfb_ms": 87,
       "uptime_tracked_pct": 99.73
     },
     "us-west-2": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 76,
-      "uptime_tracked_pct": 99.18
+      "ttfb_ms": 105,
+      "uptime_tracked_pct": 99.19
     },
     "us-west-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 91,
+      "ttfb_ms": 97,
       "uptime_tracked_pct": 99.59
     },
     "eu-west-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 119,
+      "ttfb_ms": 121,
       "uptime_tracked_pct": 99.46
     },
     "eu-central-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 141,
+      "ttfb_ms": 142,
       "uptime_tracked_pct": 99.73
     },
     "me-south-1": {
@@ -60,28 +60,24 @@
     "ap-southeast-1": {
       "status": "warn",
       "http_status": "200",
-      "ttfb_ms": 214,
+      "ttfb_ms": 246,
       "uptime_tracked_pct": 0.54
     },
     "ap-southeast-2": {
       "status": "warn",
       "http_status": "200",
-      "ttfb_ms": 230,
+      "ttfb_ms": 227,
       "uptime_tracked_pct": 0.54
     },
     "sa-east-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 162,
+      "ttfb_ms": 167,
       "uptime_tracked_pct": 97.96
     }
   },
   "history": {
     "us-east-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 54
-      },
       {
         "t": "00:10:39",
         "ttfb": 50
@@ -269,13 +265,13 @@
       {
         "t": "04:57:24",
         "ttfb": 62
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 60
       }
     ],
     "us-east-2": [
-      {
-        "t": "18:25:44",
-        "ttfb": 40
-      },
       {
         "t": "00:10:39",
         "ttfb": 38
@@ -463,13 +459,13 @@
       {
         "t": "04:57:24",
         "ttfb": 59
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 87
       }
     ],
     "us-west-2": [
-      {
-        "t": "18:25:44",
-        "ttfb": 100
-      },
       {
         "t": "00:10:39",
         "ttfb": 94
@@ -657,13 +653,13 @@
       {
         "t": "04:57:24",
         "ttfb": 76
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 105
       }
     ],
     "us-west-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 88
-      },
       {
         "t": "00:10:39",
         "ttfb": 84
@@ -851,13 +847,13 @@
       {
         "t": "04:57:24",
         "ttfb": 91
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 97
       }
     ],
     "eu-west-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 119
-      },
       {
         "t": "00:10:39",
         "ttfb": 97
@@ -1045,13 +1041,13 @@
       {
         "t": "04:57:24",
         "ttfb": 119
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 121
       }
     ],
     "eu-central-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 140
-      },
       {
         "t": "00:10:39",
         "ttfb": 134
@@ -1239,13 +1235,13 @@
       {
         "t": "04:57:24",
         "ttfb": 141
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 142
       }
     ],
     "me-south-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": null
-      },
       {
         "t": "00:10:39",
         "ttfb": null
@@ -1433,13 +1429,13 @@
       {
         "t": "04:57:24",
         "ttfb": null
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": null
       }
     ],
     "ap-southeast-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 254
-      },
       {
         "t": "00:10:39",
         "ttfb": 245
@@ -1627,13 +1623,13 @@
       {
         "t": "04:57:24",
         "ttfb": 214
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 246
       }
     ],
     "ap-southeast-2": [
-      {
-        "t": "18:25:44",
-        "ttfb": 221
-      },
       {
         "t": "00:10:39",
         "ttfb": 226
@@ -1821,13 +1817,13 @@
       {
         "t": "04:57:24",
         "ttfb": 230
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 227
       }
     ],
     "sa-east-1": [
-      {
-        "t": "18:25:44",
-        "ttfb": 166
-      },
       {
         "t": "00:10:39",
         "ttfb": 159
@@ -2015,6 +2011,10 @@
       {
         "t": "04:57:24",
         "ttfb": 162
+      },
+      {
+        "t": "22:17:24",
+        "ttfb": 167
       }
     ]
   },
@@ -2202,44 +2202,44 @@
   ],
   "uptime_tracking": {
     "us-east-1": {
-      "total": 736,
-      "good": 731
-    },
-    "us-east-2": {
-      "total": 736,
-      "good": 734
-    },
-    "us-west-2": {
-      "total": 736,
-      "good": 730
-    },
-    "us-west-1": {
-      "total": 736,
-      "good": 733
-    },
-    "eu-west-1": {
-      "total": 736,
+      "total": 737,
       "good": 732
     },
-    "eu-central-1": {
-      "total": 736,
+    "us-east-2": {
+      "total": 737,
+      "good": 735
+    },
+    "us-west-2": {
+      "total": 737,
+      "good": 731
+    },
+    "us-west-1": {
+      "total": 737,
       "good": 734
     },
+    "eu-west-1": {
+      "total": 737,
+      "good": 733
+    },
+    "eu-central-1": {
+      "total": 737,
+      "good": 735
+    },
     "me-south-1": {
-      "total": 736,
+      "total": 737,
       "good": 0
     },
     "ap-southeast-1": {
-      "total": 736,
+      "total": 737,
       "good": 4
     },
     "ap-southeast-2": {
-      "total": 736,
+      "total": 737,
       "good": 4
     },
     "sa-east-1": {
-      "total": 736,
-      "good": 721
+      "total": 737,
+      "good": 722
     }
   }
 }
