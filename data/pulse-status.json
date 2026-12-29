@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:06:32Z",
+  "generated_at": "2026-12-29T16:28:47Z",
   "target": "https://zeinan.fyi",
   "overall": "down",
   "tracking_started_at": null,
@@ -10,45 +10,45 @@
       "status": "good"
     },
     "dns": {
-      "ms": 208,
-      "status": "warn"
+      "ms": 29,
+      "status": "good"
     }
   },
   "regions": {
     "us-east-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 61,
+      "ttfb_ms": 60,
       "uptime_tracked_pct": 98.99
     },
     "us-east-2": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 46,
+      "ttfb_ms": 40,
       "uptime_tracked_pct": 99.37
     },
     "us-west-2": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 96,
+      "ttfb_ms": 107,
       "uptime_tracked_pct": 98.86
     },
     "us-west-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 95,
+      "ttfb_ms": 96,
       "uptime_tracked_pct": 99.24
     },
     "eu-west-1": {
       "status": "down",
       "http_status": "no probe",
       "ttfb_ms": null,
-      "uptime_tracked_pct": 92.79
+      "uptime_tracked_pct": 92.68
     },
     "eu-central-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 134,
+      "ttfb_ms": 148,
       "uptime_tracked_pct": 99.24
     },
     "me-south-1": {
@@ -60,28 +60,24 @@
     "ap-southeast-1": {
       "status": "warn",
       "http_status": "200",
-      "ttfb_ms": 259,
+      "ttfb_ms": 246,
       "uptime_tracked_pct": 0.51
     },
     "ap-southeast-2": {
       "status": "warn",
       "http_status": "200",
-      "ttfb_ms": 222,
+      "ttfb_ms": 226,
       "uptime_tracked_pct": 0.51
     },
     "sa-east-1": {
       "status": "good",
       "http_status": "200",
-      "ttfb_ms": 167,
+      "ttfb_ms": 177,
       "uptime_tracked_pct": 97.6
     }
   },
   "history": {
     "us-east-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": 55
-      },
       {
         "t": "23:31:08",
         "ttfb": 64
@@ -269,13 +265,13 @@
       {
         "t": "08:06:32",
         "ttfb": 61
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 60
       }
     ],
     "us-east-2": [
-      {
-        "t": "19:39:37",
-        "ttfb": 46
-      },
       {
         "t": "23:31:08",
         "ttfb": 44
@@ -463,13 +459,13 @@
       {
         "t": "08:06:32",
         "ttfb": 46
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 40
       }
     ],
     "us-west-2": [
-      {
-        "t": "19:39:37",
-        "ttfb": 107
-      },
       {
         "t": "23:31:08",
         "ttfb": 107
@@ -657,13 +653,13 @@
       {
         "t": "08:06:32",
         "ttfb": 96
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 107
       }
     ],
     "us-west-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": 102
-      },
       {
         "t": "23:31:08",
         "ttfb": 95
@@ -851,13 +847,13 @@
       {
         "t": "08:06:32",
         "ttfb": 95
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 96
       }
     ],
     "eu-west-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": null
-      },
       {
         "t": "23:31:08",
         "ttfb": null
@@ -1045,13 +1041,13 @@
       {
         "t": "08:06:32",
         "ttfb": null
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": null
       }
     ],
     "eu-central-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": 136
-      },
       {
         "t": "23:31:08",
         "ttfb": 142
@@ -1239,13 +1235,13 @@
       {
         "t": "08:06:32",
         "ttfb": 134
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 148
       }
     ],
     "me-south-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": null
-      },
       {
         "t": "23:31:08",
         "ttfb": null
@@ -1433,13 +1429,13 @@
       {
         "t": "08:06:32",
         "ttfb": null
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": null
       }
     ],
     "ap-southeast-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": 235
-      },
       {
         "t": "23:31:08",
         "ttfb": 248
@@ -1627,13 +1623,13 @@
       {
         "t": "08:06:32",
         "ttfb": 259
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 246
       }
     ],
     "ap-southeast-2": [
-      {
-        "t": "19:39:37",
-        "ttfb": 228
-      },
       {
         "t": "23:31:08",
         "ttfb": 226
@@ -1821,13 +1817,13 @@
       {
         "t": "08:06:32",
         "ttfb": 222
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 226
       }
     ],
     "sa-east-1": [
-      {
-        "t": "19:39:37",
-        "ttfb": 167
-      },
       {
         "t": "23:31:08",
         "ttfb": 178
@@ -2015,6 +2011,10 @@
       {
         "t": "08:06:32",
         "ttfb": 167
+      },
+      {
+        "t": "16:28:47",
+        "ttfb": 177
       }
     ]
   },
@@ -2202,44 +2202,44 @@
   ],
   "uptime_tracking": {
     "us-east-1": {
-      "total": 791,
-      "good": 783
+      "total": 792,
+      "good": 784
     },
     "us-east-2": {
-      "total": 791,
-      "good": 786
+      "total": 792,
+      "good": 787
     },
     "us-west-2": {
-      "total": 791,
-      "good": 782
+      "total": 792,
+      "good": 783
     },
     "us-west-1": {
-      "total": 791,
-      "good": 785
+      "total": 792,
+      "good": 786
     },
     "eu-west-1": {
-      "total": 791,
+      "total": 792,
       "good": 734
     },
     "eu-central-1": {
-      "total": 791,
-      "good": 785
+      "total": 792,
+      "good": 786
     },
     "me-south-1": {
-      "total": 791,
+      "total": 792,
       "good": 0
     },
     "ap-southeast-1": {
-      "total": 791,
+      "total": 792,
       "good": 4
     },
     "ap-southeast-2": {
-      "total": 791,
+      "total": 792,
       "good": 4
     },
     "sa-east-1": {
-      "total": 791,
-      "good": 772
+      "total": 792,
+      "good": 773
     }
   }
 }
